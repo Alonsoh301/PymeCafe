@@ -1,35 +1,96 @@
-﻿@model IEnumerable<PymeCafe.Models.Publicacion>
-
-@{
+﻿@{
     ViewData["Title"] = "Inicio";
 }
 
-<h2 class="text-center my-4">Bienvenido a PymeCafe</h2>
+@section Styles {
+    <!-- Usa el mismo css del panel -->
+    <link rel="stylesheet" href="~/css/admin-dashboard.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/publicacion.css" asp-append-version="true" />
+    <!-- Pequeños ajustes solo para esta pantalla -->
+    
+}
 
-<div class="container">
-    <div class="row row-cols-1 row-cols-md-3 g-4">
-        @if (Model != null && Model.Any())
-        {
-            @foreach (var publicacion in Model)
-            {
-                <div class="col">
-                    <div class="card shadow-sm">
-                        <img src="@publicacion.ImagenRuta" class="card-img-top" alt="@publicacion.Titulo" />
-                        <div class="card-body">
-                            <h5 class="card-title text-success">@publicacion.Titulo</h5>
-                            <p class="card-text">@publicacion.Descripcion</p>
-                            <p class="text-muted">
-                                <small>Publicado el: @publicacion.FechaPublicacion.ToString("dd/MM/yyyy")</small>
-                            </p>
-                            <a href="#" class="btn btn-success">Leer Más</a>
-                        </div>
+<div class="home-wrap py-3 px-2 px-md-3">
+    <h1 class="home-title display-6">Bienvenido a PymeCafe</h1>
+    <div class="home-sub">Últimas novedades y accesos rápidos.</div>
+
+    <div class="row g-3">
+        <!-- Columna izquierda: tarjeta destacada -->
+        <div class="col-lg-7">
+            <div class="card-feature">
+                <img src="~/images/news/teclado.jpg"
+                     alt="Nueva actualización en la web"
+                     onerror="this.onerror=null;this.src='@Url.Content("~/images/placeholder.png")'">
+                <div class="body">
+                    <h3 class="feat-title">Nueva update en la página web</h3>
+                    <p>
+                        En estos días el equipo de TI se encargó de resolver ajustes y mejoras en el funcionamiento
+                        general del sitio para una experiencia más fluida.
+                    </p>
+                    <div class="feat-meta mb-3">
+                        <!-- reloj svg -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                            <path d="M12 1.75a10.25 10.25 0 1 0 0 20.5 10.25 10.25 0 0 0 0-20.5Zm0 1.5a8.75 8.75 0 1 1 0 17.5 8.75 8.75 0 0 1 0-17.5Zm-.75 3.75a.75.75 0 0 1 1.5 0v5l3.25 1.95a.75.75 0 1 1-.75 1.3l-3.6-2.16a.75.75 0 0 1-.37-.65v-5.44Z" />
+                        </svg>
+                        <span>Publicado el: <strong>15/10/2025</strong></span>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <a asp-controller="Publicacion" asp-action="Detalle" asp-route-id="1" class="pill pill-success">Leer más</a>
+                        <a asp-controller="Publicacion" asp-action="Index" class="pill pill-outline">Todas las publicaciones</a>
                     </div>
                 </div>
-            }
-        }
-        else
-        {
-            <p class="text-center text-muted">No hay publicaciones disponibles.</p>
-        }
+            </div>
+        </div>
+
+        <!-- Columna derecha: accesos rápidos -->
+        <div class="col-lg-5">
+            <div class="quick-card">
+                <h3 class="quick-title">Accesos rápidos</h3>
+                <div class="quick-list">
+
+                    <div class="quick-item">
+                        <!-- carrito -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 2a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM4 4H2V2h3a1 1 0 0 1 .97.76L6.6 6H21a1 1 0 0 1 .96 1.27l-2 7A1 1 0 0 1 19 15H8a1 1 0 0 1-.97-.76L5.1 7H4Zm4.38 9h9.73l1.43-5H6.52l1.86 5Z" />
+                        </svg>
+                        <a asp-controller="Tienda" asp-action="Index">Ir a la tienda</a>
+                    </div>
+
+                    <div class="quick-item">
+                        <!-- pedidos -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M6 2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V4a2 2 0 0 1 2-2Zm0 2v11.38l3-1.5 3 1.5 3-1.5 3 1.5V4H6Z" />
+                        </svg>
+                        <a asp-controller="perfil" asp-action="pedidos">Ver pedidos</a>
+                    </div>
+
+                    <div class="quick-item">
+                        <!-- productos -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M3 7l9-5 9 5-9 5-9-5Zm0 4 9 5 9-5v6l-9 5-9-5v-6Z" />
+                        </svg>
+                        <a asp-controller="Productos" asp-action="Index">Ver productos</a>
+                    </div>
+
+                    <div class="quick-item">
+                        <!-- recomendaciones -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2a7 7 0 0 1 7 7c0 4.42-4 8-7 11-3-3-7-6.58-7-11a7 7 0 0 1 7-7Zm0 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" />
+                        </svg>
+                        <a asp-controller="perfil" asp-action="Recomendaciones">Recomendaciones</a>
+                    </div>
+
+                    <div class="quick-item">
+                        <!-- volver al panel -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M10 19v-4h4v4h5v-6h3L12 3 2 13h3v6h5Z" />
+                        </svg>
+                        <a asp-controller="Admin" asp-action="Index">Ir al panel</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
     </div>
 </div>

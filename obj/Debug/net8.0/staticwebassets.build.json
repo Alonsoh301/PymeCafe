@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "4TIAbUgLZgRmEfz+pRylLFYY9dweAKbGg/IokPWaoMU=",
+  "Hash": "nwyQPxR+eafUqLXodtGJYwQO2hjWjw+VrTs/Nz2tB04=",
   "Source": "PymeCafe",
   "BasePath": "_content/PymeCafe",
   "Mode": "Default",
@@ -57,6 +57,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\PymeCafe.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\admin-dashboard.css",
+      "SourceId": "PymeCafe",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\",
+      "BasePath": "_content/PymeCafe",
+      "RelativePath": "css/admin-dashboard#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "y15izgufra",
+      "Integrity": "Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\admin-dashboard.css"
     },
     {
       "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\dashboard.css",
@@ -122,6 +143,27 @@
       "OriginalItemSpec": "wwwroot\\css\\pagar.css"
     },
     {
+      "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\publicacion.css",
+      "SourceId": "PymeCafe",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\",
+      "BasePath": "_content/PymeCafe",
+      "RelativePath": "css/publicacion#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vg9wm8b8pi",
+      "Integrity": "753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\publicacion.css"
+    },
+    {
       "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\site.css",
       "SourceId": "PymeCafe",
       "SourceType": "Discovered",
@@ -136,11 +178,53 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "5gftdee5ld",
-      "Integrity": "dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ=",
+      "Fingerprint": "enu0dxnq5j",
+      "Integrity": "1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\Skeleton.css",
+      "SourceId": "PymeCafe",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\",
+      "BasePath": "_content/PymeCafe",
+      "RelativePath": "css/Skeleton#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "qnuh98f9d5",
+      "Integrity": "ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Skeleton.css"
+    },
+    {
+      "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\tienda.css",
+      "SourceId": "PymeCafe",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\",
+      "BasePath": "_content/PymeCafe",
+      "RelativePath": "css/tienda#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "qiwixcq7ii",
+      "Integrity": "3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\tienda.css"
     },
     {
       "Identity": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\favicon.ico",
@@ -10204,6 +10288,88 @@
   ],
   "Endpoints": [
     {
+      "Route": "css/admin-dashboard.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\admin-dashboard.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 20:33:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk="
+        }
+      ]
+    },
+    {
+      "Route": "css/admin-dashboard.y15izgufra.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\admin-dashboard.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 20:33:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y15izgufra"
+        },
+        {
+          "Name": "label",
+          "Value": "css/admin-dashboard.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk="
+        }
+      ]
+    },
+    {
       "Route": "css/dashboard.css",
       "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\dashboard.css",
       "Selectors": [],
@@ -10450,8 +10616,8 @@
       ]
     },
     {
-      "Route": "css/site.5gftdee5ld.css",
-      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\site.css",
+      "Route": "css/publicacion.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\publicacion.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -10460,7 +10626,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "15947"
+          "Value": "2310"
         },
         {
           "Name": "Content-Type",
@@ -10468,11 +10634,48 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ=\""
+          "Value": "\"753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Oct 2024 00:12:44 GMT"
+          "Value": "Wed, 15 Oct 2025 21:19:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw="
+        }
+      ]
+    },
+    {
+      "Route": "css/publicacion.vg9wm8b8pi.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\publicacion.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2310"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 21:19:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10482,15 +10685,15 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5gftdee5ld"
+          "Value": "vg9wm8b8pi"
         },
         {
           "Name": "label",
-          "Value": "css/site.css"
+          "Value": "css/publicacion.css"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ="
+          "Value": "sha256-753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw="
         }
       ]
     },
@@ -10505,7 +10708,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "15947"
+          "Value": "4190"
         },
         {
           "Name": "Content-Type",
@@ -10513,11 +10716,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ=\""
+          "Value": "\"1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Oct 2024 00:12:44 GMT"
+          "Value": "Wed, 15 Oct 2025 18:26:57 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10527,7 +10730,216 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ="
+          "Value": "sha256-1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.enu0dxnq5j.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4190"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 18:26:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enu0dxnq5j"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM="
+        }
+      ]
+    },
+    {
+      "Route": "css/Skeleton.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\Skeleton.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 22:10:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw="
+        }
+      ]
+    },
+    {
+      "Route": "css/Skeleton.qnuh98f9d5.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\Skeleton.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 22:10:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qnuh98f9d5"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Skeleton.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw="
+        }
+      ]
+    },
+    {
+      "Route": "css/tienda.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\tienda.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5546"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 19:45:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys="
+        }
+      ]
+    },
+    {
+      "Route": "css/tienda.qiwixcq7ii.css",
+      "AssetFile": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\tienda.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5546"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 15 Oct 2025 19:45:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qiwixcq7ii"
+        },
+        {
+          "Name": "label",
+          "Value": "css/tienda.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys="
         }
       ]
     },

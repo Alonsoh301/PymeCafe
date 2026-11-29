@@ -385,6 +385,14 @@
       "PackagePath": "staticwebassets\\Images\\placeholder.png"
     },
     {
+      "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\Skeleton.css",
+      "PackagePath": "staticwebassets\\css\\Skeleton.css"
+    },
+    {
+      "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\admin-dashboard.css",
+      "PackagePath": "staticwebassets\\css\\admin-dashboard.css"
+    },
+    {
       "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\dashboard.css",
       "PackagePath": "staticwebassets\\css\\dashboard.css"
     },
@@ -397,8 +405,16 @@
       "PackagePath": "staticwebassets\\css\\pagar.css"
     },
     {
+      "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\publicacion.css",
+      "PackagePath": "staticwebassets\\css\\publicacion.css"
+    },
+    {
       "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\site.css",
       "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\css\\tienda.css",
+      "PackagePath": "staticwebassets\\css\\tienda.css"
     },
     {
       "Id": "C:\\Users\\alons\\OneDrive\\Documentos\\GitHub\\pyme\\wwwroot\\favicon.ico",

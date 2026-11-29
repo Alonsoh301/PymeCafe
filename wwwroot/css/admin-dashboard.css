@@ -1,0 +1,113 @@
+:root {
+    --green: #00b207;
+    --text: #1a1a1a;
+    --muted: #6b7280;
+    --tile-bg: #ffffff;
+    --tile-bd: #ececec;
+    --tile-shadow: 0 10px 28px rgba(0,0,0,.06);
+    --tile-shadow-hover: 0 16px 40px rgba(0,0,0,.10);
+}
+
+.dash-wrap {
+    max-width: 1200px;
+    margin: 20px auto 48px;
+    padding: 0 16px
+}
+
+.dash-title {
+    text-align: center;
+    font-weight: 800;
+    font-size: 2.2rem;
+    color: var(--text);
+    margin: 10px 0 26px
+}
+
+.tiles-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 18px
+}
+
+@media (max-width:1024px) {
+    .tiles-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr))
+    }
+}
+
+@media (max-width:640px) {
+    .tiles-grid {
+        grid-template-columns: 1fr
+    }
+}
+
+.tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    background: var(--tile-bg);
+    border: 1px solid var(--tile-bd);
+    border-radius: 16px;
+    padding: 26px 22px;
+    text-decoration: none;
+    color: var(--text);
+    box-shadow: var(--tile-shadow);
+    transition: transform .18s ease,box-shadow .18s ease,border-color .18s ease
+}
+
+    .tile:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--tile-shadow-hover);
+        border-color: #e7f7ea
+    }
+
+.tile-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #eaf9ed;
+    color: var(--green);
+    display: grid;
+    place-items: center;
+    margin-bottom: 2px
+}
+    /* SVG heredando color y tamaño */
+    .tile-icon svg {
+        width: 28px;
+        height: 28px;
+        display: block;
+        fill: currentColor
+    }
+
+.tile-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin: 4px 0 2px
+}
+
+.tile-desc {
+    color: var(--muted);
+    line-height: 1.5;
+    min-height: 3.3em;
+    margin: 0 0 10px
+}
+
+.tile-link {
+    display: inline-block;
+    font-weight: 700;
+    color: #fff;
+    background: var(--green);
+    padding: 10px 16px;
+    border-radius: 12px;
+    transition: filter .15s ease,transform .15s ease
+}
+
+.tile:hover .tile-link {
+    filter: brightness(.96);
+    transform: translateY(-1px)
+}
+
+.tile:active .tile-link {
+    transform: translateY(0)
+}

@@ -1,0 +1,129 @@
+/* wwwroot/css/publicacion.css */
+.home-wrap {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.home-title {
+    font-weight: 800;
+    letter-spacing: .2px;
+    margin: 10px 0 4px;
+}
+
+.home-sub {
+    opacity: .75;
+    margin-bottom: 20px;
+}
+
+.card-feature {
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    box-shadow: 0 6px 22px rgba(0,0,0,.06);
+    overflow: hidden;
+    background: #fff;
+}
+
+    .card-feature img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        display: block;
+        background: #f6f7f8;
+    }
+
+    .card-feature .body {
+        padding: 18px 20px;
+    }
+
+.feat-title {
+    font-weight: 800;
+    margin: 2px 0 8px;
+}
+
+.feat-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: .95rem;
+    opacity: .8;
+}
+
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 700;
+    border: 0;
+}
+
+.pill-success {
+    background: #00b207;
+    color: #fff;
+}
+
+.pill-outline {
+    background: #fff;
+    color: #00b207;
+    border: 1px solid #00b207;
+}
+
+.quick-card {
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    box-shadow: 0 6px 22px rgba(0,0,0,.06);
+    background: #fff;
+    padding: 18px 20px;
+}
+
+.quick-title {
+    font-weight: 800;
+    margin: 4px 0 12px;
+    text-align: center;
+}
+
+.quick-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quick-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid #eef2f7;
+    transition: transform .15s ease, box-shadow .2s ease;
+}
+
+    .quick-item:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 8px 20px rgba(0,0,0,.06);
+    }
+
+    .quick-item svg {
+        width: 22px;
+        height: 22px;
+        color: #00b207;
+        flex: 0 0 22px;
+    }
+
+    .quick-item a {
+        font-weight: 600;
+        text-decoration: none;
+        color: #111;
+    }
+
+        .quick-item a:hover {
+            text-decoration: underline;
+        }
+
+/* responsive */
+@media (max-width: 992px) {
+    .card-feature img {
+        height: 220px;
+    }
+}

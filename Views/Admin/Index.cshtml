@@ -1,138 +1,140 @@
 @{
-    ViewData["Title"] = "Inicio";
+    ViewData["Title"] = "Menú Principal";
 }
 
+<link rel="stylesheet" href="~/css/admin-dashboard.css" />
 
-@{
-    ViewData["Title"] = "Índice de Vistas";
-}
+<div class="dash-wrap">
+    <h1 class="dash-title">Menú Principal</h1>
 
-<h2 class="text-center my-4">Menú Principal</h2>
+    <noscript>
+        <div class="tiles-grid">
+            <a class="tile" href="@Url.Action("Index","Categoria")">
+                <div class="tile-icon">
+                    <!-- Tag -->
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41 11 3.83A2.995 2.995 0 0 0 8.88 3H4a1 1 0 0 0-1 1v4.88c0 .8.32 1.56.88 2.12l9.58 9.59a2 2 0 0 0 2.83 0l4.3-4.3a2 2 0 0 0 0-2.88ZM7.5 7A1.5 1.5 0 1 1 6 8.5 1.5 1.5 0 0 1 7.5 7Z" /></svg>
+                </div>
+                <h3 class="tile-title">Categoría</h3>
+                <p class="tile-desc">Gestiona las categorías de productos.</p>
+                <span class="tile-link">Ver Categorías</span>
+            </a>
+            <!-- … el resto de tarjetas del fallback se pueden dejar sin SVG o igual que abajo … -->
+        </div>
+    </noscript>
 
-<div class="container">
-    <div class="row row-cols-1 row-cols-md-3 g-4">
-        <!-- Categoria -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Categoría</h5>
-                    <p class="card-text">Gestiona las categorías de productos.</p>
-                    <a href="@Url.Action("Index", "Categoria")" class="btn btn-custom">Ver Categorías</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Detalles Pedido -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Detalles de Pedido</h5>
-                    <p class="card-text">Mira los detalles de todos los pedidos.</p>
-                    <a href="@Url.Action("Index", "DetallesPedido")" class="btn btn-custom">Ver Detalles de Pedido</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Notificación -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Notificaciones</h5>
-                    <p class="card-text">Gestiona tus notificaciones importantes.</p>
-                    <a href="@Url.Action("Index", "Notificacion")" class="btn btn-custom">Ver Notificaciones</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Pedidos -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Pedidos</h5>
-                    <p class="card-text">Administra todos los pedidos realizados.</p>
-                    <a href="@Url.Action("Index", "Pedido")" class="btn btn-custom">Ver Pedidos</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Producto -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Productos</h5>
-                    <p class="card-text">Explora los productos disponibles en la tienda.</p>
-                    <a href="@Url.Action("Index", "Producto")" class="btn btn-custom">Ver Productos</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tienda -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Tienda</h5>
-                    <p class="card-text">Explora los productos disponibles y compra en la tienda en línea.</p>
-                    <a href="@Url.Action("Index", "Tienda")" class="btn btn-custom">Ir a la Tienda</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Puntos de Lealtad -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Puntos de Lealtad</h5>
-                    <p class="card-text">Administra los puntos de lealtad de tus clientes.</p>
-                    <a href="@Url.Action("Index", "PuntosdeLealtad")" class="btn btn-custom">Ver Puntos de Lealtad</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Recomendación -->
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Recomendaciones</h5>
-                    <p class="card-text">Gestiona las recomendaciones para clientes.</p>
-                    <a href="@Url.Action("Index", "Recomendacion")" class="btn btn-custom">Ver Recomendaciones</a>
-                </div>
-            </div>
-        </div>
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Usuarios</h5>
-                    <p class="card-text">Gestiona los datos de clientes.</p>
-                    <a href="@Url.Action("Index", "Usuario")" class="btn btn-custom">Ver Recomendaciones</a>
-                </div>
-            </div>
-        </div>
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Valoraciones de productos</h5>
-                    <p class="card-text">Gestiona las valoraciones de los clientes.</p>
-                    <a href="@Url.Action("Index", "Valoracionesdeproducto")" class="btn btn-custom">Ver Recomendaciones</a>
-                </div>
-            </div>
-        </div>
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Publicaciones</h5>
-                    <p class="card-text">Gestiona las publicaciones de tu aplicación.</p>
-                    <a href="@Url.Action("Index", "Publicacion")" class="btn btn-custom">Ver Publicaciones</a>
-                </div>
-            </div>
-        </div>
-        <div class="col">
-            <div class="card shadow-sm">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Reportes</h5>
-                    <p class="card-text">Genera los reportes aqui.</p>
-                    <a href="@Url.Action("Index", "Reportes")" class="btn btn-custom">Ver Reportes</a>
-                </div>
-            </div>
-        </div>
-    </div>
+    <div id="admin-dashboard"></div>
 </div>
+
+@section Scripts {
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+        // Íconos SVG reutilizables (funciones que devuelven JSX)
+        const I = {
+          Tag: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.59 13.41 11 3.83A2.995 2.995 0 0 0 8.88 3H4a1 1 0 0 0-1 1v4.88c0 .8.32 1.56.88 2.12l9.58 9.59a2 2 0 0 0 2.83 0l4.3-4.3a2 2 0 0 0 0-2.88ZM7.5 7A1.5 1.5 0 1 1 6 8.5 1.5 1.5 0 0 1 7.5 7Z"/>
+            </svg>
+          ),
+          Receipt: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 2h12a1 1 0 0 1 1 1v16.59l-2-2-2 2-2-2-2 2-2-2-2 2V3a1 1 0 0 1 1-1Zm3 7h6v2H9V9Zm0-4h6v2H9V5Z"/>
+            </svg>
+          ),
+          Bell: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2Zm6-6V11a6 6 0 1 0-12 0v5l-2 2v1h16v-1l-2-2Z"/>
+            </svg>
+          ),
+          Box: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m21 8-9-5-9 5 9 5 9-5Zm-9 7-7-3.89V19l7 4 7-4v-7.89L12 15Z"/>
+            </svg>
+          ),
+          Bag: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 7V6a5 5 0 1 1 10 0v1h3v14H4V7h3Zm2 0h6V6a3 3 0 1 0-6 0v1Z"/>
+            </svg>
+          ),
+          Cart: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 .001 3.999A2 2 0 0 0 17 18ZM6.34 6H22l-2.1 7.45A2 2 0 0 1 18 15H9a2 2 0 0 1-1.94-1.5L5 5H2V3h3a1 1 0 0 1 .97.75L6.34 6Z"/>
+            </svg>
+          ),
+          Target: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2v2a8 8 0 1 1-8 8H2a10 10 0 1 0 10-10ZM7 12a5 5 0 1 0 5-5v2a3 3 0 1 1-3 3H7Z"/>
+            </svg>
+          ),
+          Bulb: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 21h6v-2H9v2Zm3-18a7 7 0 0 0-4 12.9V18h8v-2.1A7 7 0 0 0 12 3Z"/>
+            </svg>
+          ),
+          User: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-5 0-9 2.5-9 5v2h18v-2c0-2.5-4-5-9-5Z"/>
+            </svg>
+          ),
+          Star: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m12 17.27 6.18 3.73-1.64-7.03L21 9.24l-7.19-.62L12 2 10.19 8.62 3 9.24l4.46 4.73-1.64 7.03L12 17.27Z"/>
+            </svg>
+          ),
+          Doc: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12V8Zm0 0v6h6"/>
+            </svg>
+          ),
+          Chart: () => (
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 3h2v18H3V3Zm16 6h2v12h-2V9ZM11 13h2v8h-2v-8Zm-6 3h2v5H5v-5Zm12-9h2v4h-2V7Zm-6 2h2v2h-2V9Z"/>
+            </svg>
+          ),
+        };
+
+        const tiles = [
+          { title:"Categoría", desc:"Gestiona las categorías de productos.", linkText:"Ver Categorías", href:"@Url.Action("Index", "Categoria")", icon:I.Tag },
+          { title:"Detalles de Pedido", desc:"Mira los detalles de todos los pedidos.", linkText:"Ver Detalles de Pedido", href:"@Url.Action("Index", "DetallePedido")", icon:I.Receipt },
+          { title:"Notificaciones", desc:"Gestiona tus notificaciones importantes.", linkText:"Ver Notificaciones", href:"@Url.Action("Index", "Notificaciones")", icon:I.Bell },
+
+          { title:"Pedidos", desc:"Administra todos los pedidos realizados.", linkText:"Ver Pedidos", href:"@Url.Action("Index", "Pedido")", icon:I.Box },
+          { title:"Productos", desc:"Explora los productos disponibles en la tienda.", linkText:"Ver Productos", href:"@Url.Action("Index", "Producto")", icon:I.Bag },
+          { title:"Tienda", desc:"Explora los productos disponibles y compra en línea.", linkText:"Ir a la Tienda", href:"@Url.Action("Index", "Tienda")", icon:I.Cart },
+
+          { title:"Puntos de Lealtad", desc:"Administra los puntos de lealtad de tus clientes.", linkText:"Ver Puntos de Lealtad", href:"@Url.Action("Index", "PuntosLealtad")", icon:I.Target },
+          { title:"Recomendaciones", desc:"Gestiona las recomendaciones para clientes.", linkText:"Ver Recomendaciones", href:"@Url.Action("Index", "Recomendacion")", icon:I.Bulb },
+          { title:"Usuarios", desc:"Gestiona los datos de clientes.", linkText:"Ver Usuarios", href:"@Url.Action("Index", "Usuario")", icon:I.User },
+
+          { title:"Valoraciones de productos", desc:"Gestiona las valoraciones de los clientes.", linkText:"Ver Valoraciones", href:"@Url.Action("Index", "ValoracionesProducto")", icon:I.Star },
+          { title:"Publicaciones", desc:"Gestiona las publicaciones de tu aplicación.", linkText:"Ver Publicaciones", href:"@Url.Action("Index", "Publicacion")", icon:I.Doc },
+          { title:"Reportes", desc:"Genera tus reportes aquí.", linkText:"Ver Reportes", href:"@Url.Action("Index", "Reportes")", icon:I.Chart },
+        ];
+
+        function Tile({ item }) {
+          const Icon = item.icon;
+          return (
+            <a className="tile" href={item.href}>
+              <div className="tile-icon" aria-hidden="true">
+                <Icon/>
+              </div>
+              <h3 className="tile-title">{item.title}</h3>
+              <p className="tile-desc">{item.desc}</p>
+              <span className="tile-link">{item.linkText}</span>
+            </a>
+          );
+        }
+
+        function Dashboard(){
+          return (
+            <div className="tiles-grid">
+              {tiles.map((t,i)=><Tile item={t} key={i}/>)}
+            </div>
+          )
+        }
+
+        ReactDOM.createRoot(document.getElementById("admin-dashboard")).render(<Dashboard />);
+    </script>
+}

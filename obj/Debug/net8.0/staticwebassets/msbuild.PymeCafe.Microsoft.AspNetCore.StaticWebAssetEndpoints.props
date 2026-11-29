@@ -1,5 +1,17 @@
 ﻿<Project>
   <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/admin-dashboard.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\admin-dashboard.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 20:33:52 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/admin-dashboard.y15izgufra.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\admin-dashboard.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"y15izgufra"},{"Name":"integrity","Value":"sha256-Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk="},{"Name":"label","Value":"_content/PymeCafe/css/admin-dashboard.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Fs00Z6OFhvlWOmC1o7gjvHD/JrkEx65qALSqLVLLtrk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 20:33:52 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/PymeCafe/css/dashboard.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\dashboard.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -36,17 +48,53 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ydzwhch0ti"},{"Name":"integrity","Value":"sha256-2hOAeRB63Gyhq\u002BAuxHB5A7J27QwgiTbzM\u002B/2wswpscg="},{"Name":"label","Value":"_content/PymeCafe/css/pagar.css"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2101"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222hOAeRB63Gyhq\u002BAuxHB5A7J27QwgiTbzM\u002B/2wswpscg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 23 Oct 2024 00:23:21 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/site.5gftdee5ld.css">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/publicacion.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\publicacion.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5gftdee5ld"},{"Name":"integrity","Value":"sha256-dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ="},{"Name":"label","Value":"_content/PymeCafe/css/site.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"15947"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 23 Oct 2024 00:12:44 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2310"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 21:19:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/publicacion.vg9wm8b8pi.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\publicacion.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vg9wm8b8pi"},{"Name":"integrity","Value":"sha256-753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw="},{"Name":"label","Value":"_content/PymeCafe/css/publicacion.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2310"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022753o6nPjRCgzKtVtdTvpnj81Z9ynKceNYWPsZGPDHBw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 21:19:35 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/PymeCafe/css/site.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"15947"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022dTjawRfJBx4bWH3dalxmzCQkfEqxEMSijBgWZ1o0ZFQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 23 Oct 2024 00:12:44 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4190"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 18:26:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/site.enu0dxnq5j.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"enu0dxnq5j"},{"Name":"integrity","Value":"sha256-1iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM="},{"Name":"label","Value":"_content/PymeCafe/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4190"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221iO1m1zaPoDz0rrZIdgk1t1oSZKvF8GcL0NlGnErzXM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 18:26:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/Skeleton.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Skeleton.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1101"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 22:10:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/Skeleton.qnuh98f9d5.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Skeleton.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qnuh98f9d5"},{"Name":"integrity","Value":"sha256-ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw="},{"Name":"label","Value":"_content/PymeCafe/css/Skeleton.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1101"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ilE0lPgT5PzMKJm8N8GbFJq/8Q9Fvb6kZkWosUKMijw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 22:10:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/tienda.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\tienda.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5546"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00223rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 19:45:01 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PymeCafe/css/tienda.qiwixcq7ii.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\tienda.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qiwixcq7ii"},{"Name":"integrity","Value":"sha256-3rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys="},{"Name":"label","Value":"_content/PymeCafe/css/tienda.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5546"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00223rk/8CgUURngZ9YauTnlo2fyAjUZuxiwWnRuQI7E/Ys=\u0022"},{"Name":"Last-Modified","Value":"Wed, 15 Oct 2025 19:45:01 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/PymeCafe/favicon.61n19gt1b8.ico">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.ico'))</AssetFile>

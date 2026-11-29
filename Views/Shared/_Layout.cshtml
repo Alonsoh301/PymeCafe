@@ -12,6 +12,8 @@
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/PymeCafe.styles.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/css/login.css" />
+    <link rel="stylesheet" href="~/css/skeleton.css" asp-append-version="true" />
+
     <style>
         /* Aseguramos que el body ocupe el 100% de la altura de la pantalla */
         html, body {
@@ -153,6 +155,9 @@
     <div class="content-container">
         <main role="main" class="pb-3">
             @RenderBody()
+            @RenderSection("React", required: false)
+            @RenderSection("Styles", required: false)
+
         </main>
     </div>
 

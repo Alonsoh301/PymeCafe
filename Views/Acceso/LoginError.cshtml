@@ -1,60 +1,117 @@
-﻿<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Error de Inicio de Sesión</title>
-    <style>
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: linear-gradient(135deg, #941B80, #0096AE);
-            font-family: Arial, sans-serif;
-            color: white;
-        }
+﻿@{
+    ViewData["Title"] = "Error de Inicio de Sesión";
+}
 
-        .container {
-            text-align: center;
-            background: rgba(255, 255, 255, 0.2);
-            padding: 20px;
-            border-radius: 12px;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-        }
-
-        h1 {
-            font-size: 24px;
-            margin-bottom: 10px;
-        }
-
-        p {
-            font-size: 16px;
-            margin-bottom: 20px;
-        }
-
-        .retry-button {
-            background-color: #28a745;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-            transition: background 0.3s ease;
-        }
-
-            .retry-button:hover {
-                background-color: #218838;
-            }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>Información Incorrecta</h1>
-        <p>El usuario o la contraseña ingresados son incorrectos. Por favor, inténtelo de nuevo.</p>
-        <button class="retry-button" onclick="window.location.href='login'">Volver a Intentar</button>
+<section class="login-error-hero">
+    <div class="login-error-card">
+        <div class="login-error-mascot" aria-hidden="true">
+            <svg viewBox="0 0 160 160" width="120" height="120">
+                <defs>
+                    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                        <stop stop-color="#00b207" offset="0" />
+                        <stop stop-color="#66d16b" offset="1" />
+                    </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" fill="url(#g1)" opacity=".15" />
+                <g transform="translate(0,6)">
+                    <path d="M80 108c22 0 30-10 30-22 0-12-8-15-30-15s-30 3-30 15c0 12 8 22 30 22z" fill="#fff" />
+                    <path d="M80 105c20 0 26-9 26-19s-6-12-26-12-26 2-26 12 6 19 26 19z" fill="#e9f5ea" />
+                    <path d="M62 72c-6-10-2-22 10-28" stroke="#00b207" stroke-width="4" fill="none" stroke-linecap="round" />
+                    <path d="M98 72c7-10 3-22-9-28" stroke="#00b207" stroke-width="4" fill="none" stroke-linecap="round" />
+                    <ellipse cx="80" cy="92" rx="12" ry="8" fill="#00b207" opacity=".2" />
+                    <circle cx="67" cy="86" r="6" fill="#111" />
+                    <circle cx="93" cy="86" r="6" fill="#111" />
+                    <path d="M72 96c3 3 13 3 16 0" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round" />
+                    <path d="M80 52c-6 0-12-6-12-12 6 0 12 6 12 12z" fill="#00b207" />
+                    <path d="M80 52c6 0 12-6 12-12-6 0-12 6-12 12z" fill="#00b207" />
+                </g>
+            </svg>
+        </div>
+        <h1 class="login-error-title">Información Incorrecta</h1>
+        <p class="login-error-text">El usuario o la contraseña ingresados son incorrectos. Inténtalo de nuevo.</p>
+        <a class="login-error-btn" href="~/Acceso/Login">Volver a intentar</a>
     </div>
-</body>
-</html>
+</section>
+
+<style>
+    .login-error-hero {
+        min-height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 48px 16px;
+        background: linear-gradient(135deg,#941B80,#0096AE);
+        color: #fff
+    }
+
+    .login-error-card {
+        width: 100%;
+        max-width: 560px;
+        text-align: center;
+        background: rgba(255,255,255,.18);
+        border-radius: 16px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 30px rgba(0,0,0,.15);
+        padding: 32px 28px
+    }
+
+    .login-error-mascot {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 8px;
+        animation: floaty 4s ease-in-out infinite
+    }
+
+    .login-error-title {
+        font-size: 24px;
+        margin: 8px 0 6px
+    }
+
+    .login-error-text {
+        font-size: 16px;
+        margin: 0 0 18px;
+        color: #f3fdf3
+    }
+
+    .login-error-btn {
+        display: inline-block;
+        background: #00b207;
+        color: #fff;
+        padding: 12px 22px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform .15s ease,box-shadow .15s ease
+    }
+
+        .login-error-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 14px rgba(0,178,7,.35)
+        }
+
+    @@keyframes floaty {
+        0%, 100% {
+            transform: translateY(0)
+        }
+
+        50% {
+            transform: translateY(-6px)
+        }
+    }
+
+    @@media (max-width:480px) {
+        .login-error-card {
+            padding: 24px 18px
+        }
+
+        .login-error-title {
+            font-size: 20px
+        }
+
+        .login-error-text {
+            font-size: 14px
+        }
+    }
+</style>
+

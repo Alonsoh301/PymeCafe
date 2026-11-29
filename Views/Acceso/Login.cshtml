@@ -1,45 +1,50 @@
-﻿@{
-    ViewData["Title"] = "Iniciar Sesión";
-    Layout = "_Layout";
+﻿@section React {
+    <div id="react-login-root"></div>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel" data-presets="env,react">
+        function LoginBox(){
+          const [correo,setCorreo]=React.useState("")
+          const [pass,setPass]=React.useState("")
+          const [show,setShow]=React.useState(false)
+          const [remember,setRemember]=React.useState(false)
+          const [submitting,setSubmitting]=React.useState(false)
+          function onSubmit(e){
+            if(!correo||!pass){ e.preventDefault(); return }
+            setSubmitting(true)
+          }
+          return (
+            <div className="card shadow-sm" style={{maxWidth:520,margin:"0 auto"}}>
+              <div className="card-body">
+                <h5 className="card-title text-center mb-3">Inicia Sesión</h5>
+                <form action="/Acceso/Login" method="post" onSubmit={onSubmit}>
+                  <div className="mb-3">
+                    <input name="CorreoElectronico" type="email" className="form-control" placeholder="Correo"
+                           value={correo} onChange={e=>setCorreo(e.target.value)} />
+                  </div>
+                  <div className="mb-2 input-group">
+                    <input name="Contraseña" type={show?"text":"password"} className="form-control" placeholder="Contraseña"
+                           value={pass} onChange={e=>setPass(e.target.value)} />
+                    <button className="btn btn-outline-secondary" type="button" onClick={()=>setShow(v=>!v)}>
+                      {show?"Ocultar":"Ver"}
+                    </button>
+                  </div>
+                  <div className="form-check mb-3">
+                    <input className="form-check-input" type="checkbox" id="rec" checked={remember}
+                           onChange={e=>setRemember(e.target.checked)} />
+                    <label className="form-check-label" htmlFor="rec">Recordar mis datos</label>
+                  </div>
+                  <button disabled={!correo||!pass||submitting} className="btn w-100" style={{background:"#00b207",color:"#fff"}}>
+                    {submitting?"Ingresando…":"Iniciar"}
+                  </button>
+                </form>
+              </div>
+            </div>
+          )
+        }
+        ReactDOM.createRoot(document.getElementById("react-login-root")).render(<LoginBox/>)
+    </script>
 }
-
-<div class="main-container">
-    <div class="login-container">
-        <h2>Inicia Sesión</h2>
-        <main>
-        <form action="/Acceso/Login" method="post">
-            <div>
-                <input type="email" id="correoElectronico" name="correoElectronico" placeholder="Correo" required />
-            </div>
-            <div>
-                <input type="password" id="contraseña" name="contraseña" placeholder="Contraseña" required />
-            </div>
-            <div class="login-options">
-                <div>
-                    <input type="checkbox" id="recordarDatos" name="recordarDatos" />
-                    <label for="recordarDatos">Recordar mis datos</label>
-                </div>
-                
-            </div>
-            <div>
-                <button type="submit">Iniciar</button>
-            </div>
-        </form>
-        </main>
-        <p>¿No tienes cuenta? <a asp-controller="Acceso" asp-action="Registrar">Registrate</a></p>
-
-        @if (ViewData["Resultado"] != null)
-        {
-            <p style="color: red;">@ViewData["Resultado"]</p>
-        }
-
-        
-        
-        @if (ViewBag.SuccessMessage != null)
-        {
-            <div class="alert alert-success">
-                @ViewBag.SuccessMessage
-            </div>
-        }
-    </div>
-</div>
